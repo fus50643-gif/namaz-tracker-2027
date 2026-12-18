@@ -1,0 +1,15 @@
+{
+  "name": "namaz-tracker-2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Namaz Tracker 2027 (personal use)",
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/local-notifications": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^7.0.0"
+  }
+}

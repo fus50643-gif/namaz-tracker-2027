@@ -1,0 +1,7 @@
+{
+  "appId": "com.personal.namaztracker2027",
+  "appName": "Namaz Tracker 2027",
+  "webDir": "www",
+  "backgroundColor": "#1f4446",
+  "android": { "allowMixedContent": false }
+}
